@@ -7,9 +7,9 @@ A full NLP pipeline that classifies movie reviews as **positive** or **negative*
 
 ## 📊 Results
 
-![Benchmark Results Table](imdb_sentiment_analysis/images/results_table.png)
+![Benchmark Results Table](images/results_table.png)
 
-![Accuracy Chart](imdb_sentiment_analysis/images/accuracy_chart.png)
+![Accuracy Chart](images/accuracy_chart.png)
 
 ---
 
@@ -106,7 +106,7 @@ Models are evaluated on 4 metrics:
 
 ### Confusion Matrices (Best vs Worst Model)
 
-![Confusion Matrices](imdb_sentiment_analysis/images/confusion_matrix.png)
+![Confusion Matrices](images/confusion_matrix.png)
 
 ---
 
@@ -114,7 +114,7 @@ Models are evaluated on 4 metrics:
 
 Logistic Regression is re-evaluated using all three feature methods to compare their effectiveness:
 
-![Feature Comparison](imdb_sentiment_analysis/images/feature_comparison.png)
+![Feature Comparison](images/feature_comparison.png)
 
 | Method | Description |
 |--------|-------------|
